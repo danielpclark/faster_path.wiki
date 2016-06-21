@@ -65,6 +65,12 @@ pub extern fn your_method_name(string: *const c_char) -> *const c_char {
 
 Optimizations and better compatibility is a learning and experimenting process.  Some of the design principles we use here may change over time.
 
+## Performance
+
+Performance is what we're aiming to achieve here.  You can experiment in the Rust benchmarks folder called `/benches` .  
+
+When using Vectors it is best to create one of a fixed size with `Vec::with_capacity(usize)` .  Otherwise a vector will create new memory places each time you add to it and that will be slower.
+
 ## Rust & FFI
 
 For advanced techniques please see the [FFI spec](https://github.com/ffi/ffi/tree/master/spec/ffi) (source code test suite)
