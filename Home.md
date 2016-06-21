@@ -21,7 +21,6 @@ This projects tests and benchmarks are run with `rake`.  The Rust commands for b
 There is some example helper code available to quickly get your code working and it looks like this:
 
 ```rust
-// Example
 #[no_mangle]
 pub extern fn one_and_two() -> RubyArray {
   let mut words = vec![];
