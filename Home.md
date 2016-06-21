@@ -38,7 +38,7 @@ use libc::c_char;
 use std::ffi::{CStr,CString};
 use std::str;
 
-//                            \/ input                   \/ output
+//                            \/ input from Ruby String  \/ output from Ruby String
 #[no_mangle]
 pub extern fn your_method_name(string: *const c_char) -> *const c_char {
 
