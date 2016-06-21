@@ -1,6 +1,6 @@
 ## Welcome to the FasterPath gem wiki!
 
-Getting started with Rust.
+Getting started contributing with Rust.
 
 After cloning the repo you have these options.
 
