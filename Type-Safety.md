@@ -13,6 +13,6 @@ A current idea is to have the Pathname object handle type errors and have Faster
 
 ### Boolean methods
 
-Except for the case of `FasterPath.blank?` the other boolean methods return `false` when given `nil`.  If you would like to `nil` check you could do `path && path.method?` or simply `path.nil?`
+Except for the case of `FasterPath.blank?` the other boolean methods return `false` when given `nil`.  If you would like to `nil` check you could do `path && path.pathname_method?` or simply `path.nil?`
 
 Implementing type errors from Rust in Ruby is being discussed in [#74](https://github.com/danielpclark/faster_path/issues/74)
