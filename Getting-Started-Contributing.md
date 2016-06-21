@@ -1,4 +1,10 @@
-## Getting started contributing with Rust.
+The primary methods to target are mostly listed in the **Why** section of the README. You may find the Ruby source code useful for Pathname's Ruby source, C source, tests, and checkout the documentation.
+
+Methods will be written as exclusively in Rust as possible. Even just writing a not in Ruby with a Rust method like `!absolute?` (not absolute) loses some of the performance already gained in Rust. Whenever feasible implement it in Rust.
+
+After checking out the repo, make sure you have Rust installed. Then `run bundle && rake build_lib` . Then, run `rake test` to run the tests, and `rake bench` for benchmarks.
+
+---
 
 After cloning the repo you have these options.
 
