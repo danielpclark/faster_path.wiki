@@ -76,7 +76,7 @@ When using Vectors it is _allegedly_ best to create one of a fixed size with `Ve
 
 ## Rust & FFI
 
-For advanced techniques please see the [FFI wiki] and [FFI spec](https://github.com/ffi/ffi/tree/master/spec/ffi) (source code test suite)
+For advanced techniques please see the [FFI wiki](https://github.com/ffi/ffi/wiki) and [FFI spec](https://github.com/ffi/ffi/tree/master/spec/ffi) (source code test suite)
 
 ## Compatibility
 
