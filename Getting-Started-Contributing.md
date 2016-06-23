@@ -12,6 +12,7 @@ After cloning the repo you have these options.
 rake build_src
 rake clean_src
 rake bench
+rake pbench
 rake test
 cargo build --release
 cargo test
